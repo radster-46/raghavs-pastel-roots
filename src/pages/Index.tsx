@@ -10,6 +10,7 @@ import gallery4 from "@/assets/gallery/4.jpg";
 import gallery5 from "@/assets/gallery/5.jpg";
 import gallery6 from "@/assets/gallery/6.jpg";
 import gallery7 from "@/assets/gallery/8.jpg";
+import gallery8 from "@/assets/gallery/journey-8.jpg.asset.json";
 const Index = () => {
   const observerRef = useRef<IntersectionObserver | null>(null);
   const galleryRef = useRef<HTMLDivElement>(null);
@@ -20,7 +21,7 @@ const Index = () => {
   const [touchEnd, setTouchEnd] = useState(0);
   const [isUserInteracting, setIsUserInteracting] = useState(false);
   
-  const galleryImages = [gallery1, gallery2, gallery3, gallery4, gallery5, gallery6, gallery7];
+  const galleryImages = [gallery1, gallery2, gallery3, gallery4, gallery5, gallery6, gallery7, gallery8.url];
 
   useEffect(() => {
     observerRef.current = new IntersectionObserver(entries => {
