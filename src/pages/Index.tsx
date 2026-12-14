@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Card } from "@/components/ui/card";
 import profilePhoto from "@/assets/main-profile.jpg";
-import kundliChart from "@/assets/kundli-chart.png";
+import kundliChart from "@/assets/kundli-chart.png.asset.json";
 import ganeshjiLogo from "@/assets/ganeshji-logo.png";
 import gallery1 from "@/assets/gallery/1.jpg";
 import gallery2 from "@/assets/gallery/2.jpg";
@@ -477,7 +477,7 @@ const Index = () => {
           
           <Card className="fade-in-section p-6 md:p-10 bg-card/50 backdrop-blur-sm border-2 border-primary/10 rounded-2xl shadow-elegant hover:border-primary/20 transition-all duration-300">
             <div className="max-w-lg mx-auto">
-              <img src={kundliChart} alt="Kundli Chart" className="w-full h-auto rounded-2xl shadow-xl ring-4 ring-primary/10" />
+              <img src={kundliChart.url} alt="Kundli Chart" className="w-full h-auto rounded-2xl shadow-xl ring-4 ring-primary/10" />
             </div>
           </Card>
         </div>
